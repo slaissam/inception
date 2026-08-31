@@ -1,0 +1,11 @@
+# Environment variables
+srcs/.env
+
+# Secrets
+secrets/
+*.txt
+
+# OS / Editor files
+.DS_Store
+*.swp
+*~
